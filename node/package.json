@@ -1,0 +1,9 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@votingworks/qrdetect": "1.0.1",
+    "node-quirc": "2.3.0",
+    "zedbar": "0.2.1",
+    "sharp": "0.33.0"
+  }
+}

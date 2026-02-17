@@ -1,0 +1,15 @@
+[package]
+name = "qr-benchmark"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+image = "0.25"
+rqrr = "0.7.1"
+zbar-rust = "0.0.23"
+zedbar = "0.2.1"
+clap = { version = "4", features = ["derive"] }
+rayon = "1.5"
+serde_json = "1"
+serde = { version = "1", features = ["derive"] }
+hex = "0.4"
